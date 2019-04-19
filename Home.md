@@ -13,7 +13,7 @@ cd /boot/overlays
 sudo wget https://github.com/insertacoin/iac_overlays/raw/master/bin/iacvga-overlay.dtbo
 `
 
-2. donwload the INSERTACO.IN JOYSTICK Manager application
+2. download the INSERTACO.IN JOYSTICK Manager application
 
 3. include this code in the end of /boot/config.txt file
 
