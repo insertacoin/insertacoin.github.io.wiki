@@ -1,23 +1,20 @@
 Welcome to the insertacoin.github.io wiki!
-*
-# Setup
+* Setup
 
-# Installation
-## Automatic Installation
+* Installation
+** Automatic Installation
 
-## Manual Installation
+** Manual Installation
 1. download the INSERTACO.IN VGA OUTPUT overlay file
-`
+=
 cd /boot/overlays
-
 sudo wget https://github.com/insertacoin/iac_overlays/raw/master/bin/iacvga-overlay.dtbo
-`
+=
 
 2. download the INSERTACO.IN JOYSTICK Manager application
 
 3. include this code in the end of /boot/config.txt file
-
-`
+=
 ## INSERT A COIN
 # Disable IIC and SPI to use VGA output
 dtparam=i2c_arm=off
@@ -41,8 +38,8 @@ hdmi_force_hotplug=1
 # Disable false warning by power supply noise issue
 # solved in revision 2
 avoid_warnings=2
-`
+=
 
-# Configuration
+* Configuration
 
-# Hardware
+* Hardware
