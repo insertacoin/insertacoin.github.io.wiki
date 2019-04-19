@@ -6,8 +6,10 @@ Welcome to the insertacoin.github.io wiki!
 
 ## Manual Installation
 1. download the INSERTACO.IN VGA OUTPUT overlay file
+
 `
 cd /boot/overlays
+
 sudo wget https://github.com/insertacoin/iac_overlays/raw/master/bin/iacvga-overlay.dtbo
 `
 
