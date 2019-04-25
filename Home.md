@@ -33,9 +33,10 @@ from left down to up right buttons
 
 # Installation
 ## Automatic Installation
-```
-No language indicated, so no syntax highlighting. 
-But let's throw in a <b>tag</b>.
+``` bash
+$ wget http://insertaco.in/iac-rpi-deb-install.sh
+$ sudo chmod a+x iac-rpi-deb-install.sh
+$ sudo iac-rpi-deb-install.sh
 ```
 
 ## Manual Installation
