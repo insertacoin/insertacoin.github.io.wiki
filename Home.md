@@ -3,6 +3,7 @@ Welcome to the insertacoin.github.io wiki!
 # Hardware
 ## Interface Pins
 ![insert a coin pinout](http://insertaco.in/iac_board.png)
+> O USO DE UMA FONTE DIFERENTE DA ESPECIFICADA PODE DANIFICAR A INTERFACE E/OU ACESSÓRIOS CONECTADOS!
 
 ## Joystick Cables
 * UP - BROWN
