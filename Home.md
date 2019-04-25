@@ -1,5 +1,3 @@
-Welcome to the insertacoin.github.io wiki!
-
 # Hardware
 ## Interface Pins
 ![insert a coin pinout](http://insertaco.in/iac_board.png)
@@ -29,8 +27,6 @@ from left down to up right buttons
 * PLAYER 2 - RED
 * GND - BLACK
 
-# Setup
-
 # Installation
 ## Automatic Installation
 ``` bash
@@ -40,6 +36,3 @@ $ sudo iac-rpi-deb-install.sh
 ```
 
 ## Manual Installation
-
-# Configuration
-
