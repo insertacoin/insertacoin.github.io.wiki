@@ -1,7 +1,32 @@
 Welcome to the insertacoin.github.io wiki!
 
 # Hardware
-![insert a coin](http://insertaco.in/iac_board.png)
+## Interface Pins
+![insert a coin pinout](http://insertaco.in/iac_board.png)
+
+## Joystick Cables
+* UP - BROWN
+* DOWN - RED
+* LEFT - ORANGE
+* RIGHT - YELLOW
+* GND - BLACK
+
+## Buttons Cables
+from left down to up right buttons
+
+* BUTTON 1 - YELLOW
+* BUTTON 2 - GREEN
+* BUTTON 3 - BLUE
+* BUTTON 4 - BROWN
+* BUTTON 5 - RED
+* BUTTON 6 - ORANGE
+* START - PURPLE
+* GND - BLACK
+
+## Select/Coin Cables
+* PLAYER 1 - BROWN
+* PLAYER 2 - RED
+* GND - BLACK
 
 # Setup
 
