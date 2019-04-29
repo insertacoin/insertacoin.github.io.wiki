@@ -6,4 +6,4 @@
 * Retropie
 * Recalbox
 * Batocera
-* Manual INstallatiom
+* Manual Instalation
