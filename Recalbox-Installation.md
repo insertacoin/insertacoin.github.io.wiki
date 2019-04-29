@@ -1,0 +1,1 @@
+**DEFAULT ROOT LOGIN PASSWORD: recalboxroot**
