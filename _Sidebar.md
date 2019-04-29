@@ -1,6 +1,6 @@
-* Instalação
-* Configuração
-** Retropie
-** Recalbox
-** Batocera
-** Manual
+**Instalação**
+**Configuração**
+* Retropie
+* Recalbox
+* Batocera
+* Manual
