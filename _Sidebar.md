@@ -3,7 +3,7 @@
 * Cable
 
 **Configuration**
-* Retropie
+* [Retropie](Retropie-Installation)
 * [Recalbox](Recalbox-Installation)
-* Batocera
-* Manual Instalation
+* [Batocera](Batocera-Installation)
+* [Manual Instalation](Manual-Installation)
