@@ -52,7 +52,12 @@ hdmi_force_hotplug=1
 # solved in revision 2
 avoid_warnings=2
 ```
-# Configure IAC Gamepat
+5. Restart
+``` bash
+reboot -f
+```
+
+# Configure IAC Gamepad
 todo: create screenshots.
 1. inside the Recalbox interface press the START button to open the MAIN MENU
 # Enable IAC Audio Output
