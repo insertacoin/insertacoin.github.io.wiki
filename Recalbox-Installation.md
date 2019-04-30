@@ -53,6 +53,7 @@ hdmi_force_hotplug=1
 avoid_warnings=2
 ```
 # Enable IAC Audio Output
+todo: create screenshots.
 1. inside the Recalbox interface press the START button to open the MAIN MENU
 2. go to SOUND SETTINGS
 3. change OUTPUT DEVICE to JACK
