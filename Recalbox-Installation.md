@@ -6,6 +6,7 @@ $ wget http://insertaco.in/iac-rpi-recalbox.sh
 $ sudo chmod a+x iac-rpi-recalbox.sh
 $ sudo iac-rpi-recalbox.sh
 ```
+> Even with this script you will need to manually enable the Audio and VGA output.
 
 # Manual Installation
 1. Remount partitions to write
