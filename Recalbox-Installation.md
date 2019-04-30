@@ -2,29 +2,29 @@
 
 # Installation Script
 ``` bash
-$ wget http://insertaco.in/iac-rpi-recalbox.sh
-$ sudo chmod a+x iac-rpi-recalbox.sh
-$ sudo iac-rpi-recalbox.sh
+wget http://insertaco.in/iac-rpi-recalbox.sh
+sudo chmod a+x iac-rpi-recalbox.sh
+sudo iac-rpi-recalbox.sh
 ```
 > Even with this script you will need to manually enable the Audio and VGA output.
 
 # Manual Installation
 1. Remount partitions to write
 ``` bash
-$ mount -o remount, rw /boot
-$ mount -o remount, rw /
+mount -o remount, rw /boot
+mount -o remount, rw /
 ```
 2. Download IAC VGA Output overlay
 ``` bash
-$ wget -P /boot/overlays/ https://github.com/insertacoin/iac_overlays/raw/master/bin/iacvga-overlay.dtbo
+wget -P /boot/overlays/ https://github.com/insertacoin/iac_overlays/raw/master/bin/iacvga-overlay.dtbo
 ```
 3. Download IAC Gamepad service
 ``` bash
-$ wget -P /usr/lib/ https://github.com/insertacoin/iac_joystick/raw/master/bin/libwiringPi.so
-$ wget -P /bin/ https://github.com/insertacoin/iac_joystick/raw/master/bin/iacgamepad
-$ chmod a+x /bin/iacgamepad
-$ wget -P /etc/init.d/ https://github.com/insertacoin/iac_joystick/raw/master/service/S99iacgamepad.sh
-$ chmod a+x /etc/init.d/S99iacgamepad.sh
+wget -P /usr/lib/ https://github.com/insertacoin/iac_joystick/raw/master/bin/libwiringPi.so
+wget -P /bin/ https://github.com/insertacoin/iac_joystick/raw/master/bin/iacgamepad
+chmod a+x /bin/iacgamepad
+wget -P /etc/init.d/ https://github.com/insertacoin/iac_joystick/raw/master/service/S99iacgamepad.sh
+chmod a+x /etc/init.d/S99iacgamepad.sh
 ```
 4. Include /boot/config.txt IAC settings
 ``` bash
@@ -60,8 +60,8 @@ todo: create screenshots.
 # Enable VGA Output
 1. as root user open the /boot/config.txt
 ``` bash
-$ mount -o remount, rw /boot
-$ nano /boot/config.txt
+mount -o remount, rw /boot
+nano /boot/config.txt
 ```
 2. search the "Enable VGA output" and uncomment the lines below
 ``` bash
