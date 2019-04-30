@@ -53,7 +53,9 @@ hdmi_force_hotplug=1
 avoid_warnings=2
 ```
 # Enable IAC Audio Output
-
+1. inside the Recalbox interface press the START button to open the MAIN MENU
+2. go to SOUND SETTINGS
+3. change OUTPUT DEVICE to JACK
 # Enable VGA Output
 1. as root user open the /boot/config.txt
 ``` bash
