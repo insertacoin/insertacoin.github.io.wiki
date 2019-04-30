@@ -4,6 +4,6 @@
 
 **Configuration**
 * Retropie
-* [Recalbox](https://github.com/insertacoin/insertacoin.github.io/wiki/Recalbox-Installation)
+* [Recalbox](Recalbox-Installation)
 * Batocera
 * Manual Instalation
