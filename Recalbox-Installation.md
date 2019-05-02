@@ -60,11 +60,13 @@ reboot -f
 # Configure IAC Gamepad
 todo: create screenshots.
 1. inside the Recalbox interface press the START button to open the MAIN MENU
+
 # Enable IAC Audio Output
 todo: create screenshots.
 1. inside the Recalbox interface press the START button to open the MAIN MENU
 2. go to SOUND SETTINGS
 3. change OUTPUT DEVICE to JACK
+
 # Enable VGA Output
 1. as root user open the /boot/config.txt
 ``` bash
