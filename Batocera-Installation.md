@@ -55,3 +55,28 @@ avoid_warnings=2
 ``` bash
 reboot -f
 ```
+
+# Configure IAC Gamepad
+todo: create screenshots.
+
+# Enable IAC Audio Output
+todo: create screenshots.
+1. inside the Recalbox interface press the START button to open the MAIN MENU
+2. go to **SOUND SETTINGS**
+3. change **OUTPUT DEVICE** to **JACK**
+
+# Enable VGA Output
+1. as root user open the /boot/config.txt
+``` bash
+mount -o remount, rw /boot
+nano /boot/config.txt
+```
+2. search the "Enable VGA output" and uncomment the lines below
+``` bash
+dtoverlay=iacvga-overlay
+enable_dpi_lcd=1
+dpi_output_format=6
+display_default_lcd=1
+dpi_group=2            # set screen resolution to 800x600
+dpi_mode=9
+```
