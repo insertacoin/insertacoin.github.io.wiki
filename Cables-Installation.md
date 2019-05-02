@@ -1,8 +1,8 @@
 # Joystick
-![Joystick Cable Colors](https://insertaco.in/img/img_iac_joystick_cable_colors.png)
+![INSERTACO.IN Joystick Cable Colors](https://insertaco.in/img/img_iac_joystick_cable_colors.png)
 
 # Buttons
-![Buttons Cable Colors](https://insertaco.in/img/img_iac_cable_colors.png)
+![INSERTACO.IN Buttons Cable Colors](https://insertaco.in/img/img_iac_cable_colors.png)
 
 # Select/Coin
-![Select Cable Colors](https://insertaco.in/img/img_iac_select_colors.png)
+![INSERTACO.IN Select Cable Colors](https://insertaco.in/img/img_iac_select_cable_colors.png)
