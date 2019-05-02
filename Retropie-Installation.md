@@ -1,8 +1,8 @@
 # Installation Script
 ``` bash
-wget http://insertaco.in/iac-rpi-deb-install.sh
-sudo chmod a+x iac-rpi-deb-install.sh
-sudo iac-rpi-deb-install.sh
+wget http://insertaco.in/iac-rpi-deb.sh
+sudo chmod a+x iac-rpi-deb.sh
+sudo iac-rpi-deb.sh
 ```
 > Even with this script you will need to manually enable the Audio and VGA output.
 
