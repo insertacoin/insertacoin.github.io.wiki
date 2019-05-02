@@ -22,5 +22,5 @@ wget -P /boot/overlays/ https://github.com/insertacoin/iac_overlays/raw/master/b
 mkdir ~/iacgamepad
 wget -P ~/iacgamepad/ https://github.com/insertacoin/iac_joystick/raw/master/bin/iacgamepad
 chmod a+x ~/iacgamepad/iacgamepad
-~/iacgamepad/iacgamepad
+echo "~/iacgamepad/iacgamepad &" >> /userdata/system/custom.sh
 ```
