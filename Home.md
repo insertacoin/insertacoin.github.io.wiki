@@ -8,4 +8,9 @@
 * [Batocera](Batocera-Installation)
 * [Manual Instalation](Manual-Installation)
 
+**Accessories**
+* [RGB Output](RGB-Output)
+
+**Tutorial**
+
 **[FAQ](FAQ)**
