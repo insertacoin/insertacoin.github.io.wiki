@@ -1,5 +1,5 @@
 **Installation**
-* [Interface](Interface-Installation#interface)
+* [Interface](Interface-Installation.interface)
 * [Cable](Cables-Installation)
 
 **Configuration**
