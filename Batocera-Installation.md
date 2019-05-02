@@ -22,5 +22,36 @@ wget -P /boot/overlays/ https://github.com/insertacoin/iac_overlays/raw/master/b
 mkdir ~/iacgamepad
 wget -P ~/iacgamepad/ https://github.com/insertacoin/iac_joystick/raw/master/bin/iacgamepad
 chmod a+x ~/iacgamepad/iacgamepad
-echo "~/iacgamepad/iacgamepad &" >> /userdata/system/custom.sh
+echo "/recalbox/share/system/iacgamepad/iacgamepad &" >> /userdata/system/custom.sh
+chmod a+x /userdata/system/custom.sh
+```
+4. Include /boot/config.txt IAC settings
+``` bash
+## INSERT A COIN
+# Disable IIC and SPI to use VGA output
+dtparam=i2c_arm=off
+dtparam=spi=off
+ 
+# Enable audio output
+dtparam=audio=on
+disable_audio_dither=1
+audio_pwm_mode=2
+dtoverlay=pwm-2chan,pin=18,func=2,pin2=19,func2=2
+hdmi_force_hotplug=1
+ 
+# Enable the VGA output
+#dtoverlay=iacvga-overlay
+#enable_dpi_lcd=1
+#dpi_output_format=6
+#display_default_lcd=1
+#dpi_group=2            # set screen resolution to 800x600
+#dpi_mode=9
+ 
+# Disable false warning by power supply noise issue
+# solved in revision 2
+avoid_warnings=2
+```
+5. Restart
+``` bash
+reboot -f
 ```
