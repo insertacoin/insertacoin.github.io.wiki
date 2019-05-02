@@ -1,6 +1,6 @@
 **Installation**
-* [Interface](Interface-Installation)
-* [Cable](Cables-Installation)
+* [Interface](Installation#interface)
+* [Cable](Installation#cables)
 
 **Configuration**
 * [Retropie](Retropie-Installation)
