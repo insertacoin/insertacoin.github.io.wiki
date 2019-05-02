@@ -3,8 +3,8 @@
 # Installation Script
 ``` bash
 wget http://insertaco.in/iac-rpi-batocera.sh
-sudo chmod a+x iac-rpi-batocera.sh
-sudo iac-rpi-batocera.sh
+chmod a+x iac-rpi-batocera.sh
+iac-rpi-batocera.sh
 ```
 
 # Manual Installation
