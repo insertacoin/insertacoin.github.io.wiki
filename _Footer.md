@@ -1,1 +1,1 @@
-Made with <i class="fas fa-heart"></i> in Brazil
+<p align="center">Made with <i class="fas fa-heart"></i> in Brazil</p>
