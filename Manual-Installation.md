@@ -1,4 +1,4 @@
-DEBIAN (RASPIBIAN, UBUNTU)
+# DEBIAN (RASPIBIAN, UBUNTU)
 1. Download IAC VGA Output overlay
 ``` bash
 sudo wget -P /boot/overlays/ https://github.com/insertacoin/iac_overlays/raw/master/bin/iacvga-overlay.dtbo
