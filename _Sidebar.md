@@ -6,7 +6,7 @@
 * [Retropie](Retropie-Installation)
 * [Recalbox](Recalbox-Installation)
 * [Batocera](Batocera-Installation)
-* [Manual Instalation](Manual-Installation)
+* [Manual Installation](Manual-Installation)
 
 **Accessories**
 * [RGB Output](RGB-Output)
