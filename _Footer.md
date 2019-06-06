@@ -1,1 +1,1 @@
-<p align="center">Made with ![](https://insertaco.in/img/img_heart.png) in Brazil</p>
+Made with ![](https://insertaco.in/img/img_heart.png) in Brazil
