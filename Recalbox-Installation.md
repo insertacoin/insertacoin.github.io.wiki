@@ -2,7 +2,7 @@
 
 # Installation Script
 ``` bash
-wget http://insertaco.in/iac-rpi-recalbox.sh
+wget https://raw.githubusercontent.com/insertacoin/insertacoin.github.io/refs/heads/master/iac-rpi-recalbox.sh
 chmod a+x iac-rpi-recalbox.sh
 ./iac-rpi-recalbox.sh
 ```
