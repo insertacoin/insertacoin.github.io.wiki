@@ -2,7 +2,7 @@
 
 # Installation Script
 ``` bash
-wget http://insertaco.in/iac-rpi-batocera.sh
+wget https://raw.githubusercontent.com/insertacoin/insertacoin.github.io/refs/heads/master/iac-rpi-batocera.sh
 chmod a+x iac-rpi-batocera.sh
 ./iac-rpi-batocera.sh
 ```
