@@ -1,6 +1,6 @@
 # Installation Script
 ``` bash
-wget http://insertaco.in/iac-rpi-deb.sh
+wget https://raw.githubusercontent.com/insertacoin/insertacoin.github.io/refs/heads/master/iac-rpi-deb.sh
 sudo chmod a+x iac-rpi-deb.sh
 sudo ./iac-rpi-deb.sh
 ```
